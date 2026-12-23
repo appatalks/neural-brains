@@ -187,7 +187,7 @@ rich==15.0.0
     # via keras
 scipy==1.15.3
     # via dm-control
-setuptools==84.0.0
+setuptools==84.1.0
     # via
     #   dm-control
     #   labmaze
